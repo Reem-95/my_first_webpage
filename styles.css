@@ -1,0 +1,53 @@
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-direction: row;
+}
+
+article {
+  flex: 2;
+  overflow-y: auto;
+}
+
+aside {
+  flex: 1;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+}
+
+li.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+h1, h2, h3 {
+  color: #4A1520;
+}
+
+p {
+  color: #4A1520;
+}
+
+a {
+  color: #C08A72;
+}
+
+#smart_thumbnail.small {
+  width: 150px;
+}
